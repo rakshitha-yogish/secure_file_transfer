@@ -1,0 +1,74 @@
+:root {
+  --accent: #c8a2c8;
+  --background: #fdf6f0;
+  --text-color: #222;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--background);
+  color: var(--text-color);
+  margin: 0;
+  padding: 20px;
+}
+
+nav.navbar {
+  background-color: var(--accent);
+  padding: 15px;
+  border-radius: 8px;
+  color: white;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.center-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input[type="text"],
+input[type="file"],
+button,
+a.btn {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b78cb7;
+}
+
+.alert {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}

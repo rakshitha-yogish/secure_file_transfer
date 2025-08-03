@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Download{% endblock %}
+
+{% block content %}
+<h2>📥 Decrypt & Download File</h2>
+
+<form method="post">
+  <div class="mb-3">
+    <input type="text" class="form-control" name="username" placeholder="Your username" required>
+  </div>
+  <div class="mb-3">
+    <input type="text" class="form-control" name="filename" placeholder="Filename (e.g. file.jpg.enc)" required>
+  </div>
+  <button type="submit" class="btn btn-warning">Download & Decrypt</button>
+</form>
+
+<div style="margin-top: 20px;">
+  <a href="{{ url_for('index') }}" class="btn btn-outline-primary">🔙 Back to Home</a>
+</div>
+{% endblock %}

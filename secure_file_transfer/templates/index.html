@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Secure File Transfer{% endblock %}
+
+{% block content %}
+<div class="text-center">
+  <h1 class="mb-4">🔐 Secure File Transfer System</h1>
+  <p class="lead">Welcome! You can register, upload encrypted files, and decrypt downloads — all securely.</p>
+
+  <!-- Flash Messages -->
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div>
+        {% for category, message in messages %}
+          <div class="alert alert-{{ category }}" role="alert">
+            {{ message }}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <div class="d-grid gap-3 col-6 mx-auto mt-4">
+    <a href="{{ url_for('register') }}" class="btn btn-outline-success btn-lg">📝 Register New User</a>
+    <a href="{{ url_for('upload') }}" class="btn btn-outline-primary btn-lg">📤 Upload Encrypted File</a>
+    <a href="{{ url_for('download') }}" class="btn btn-outline-warning btn-lg">📥 Decrypt & Download</a>
+  </div>
+</div>
+{% endblock %}
